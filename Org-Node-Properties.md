@@ -19,3 +19,10 @@ and the corresponding generated node:
       :END:
     
       Hello, World!!!
+
+In more details:
+- The summary is mapped onto the node name;
+- the description to the node body;
+- the UID to the ID property;
+- the STATUS and LOCATION to the corresponding properties;
+- and the DTSTART and DTEND are used to bind a date range to the node.
